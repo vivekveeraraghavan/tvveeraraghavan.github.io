@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veeraraghavan TV portfolio</title>
-<meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career scale from 2005 to today, four case studies with simple flow diagrams, working principles and contact details. Styled like a precision instrument: aluminium ground, black type and an orange pointer. Also known as a PM portfolio, personal website or case study site.">
+<meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career scale from 2005 to today, four case studies with simple flow diagrams, working principles and contact details. Styled like a precision instrument: soft blue ground, black type and an orange pointer. Also known as a PM portfolio, personal website or case study site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE occasion: a personal website, calm and exact, for hiring managers
    IDEA a precision instrument: a career read off one long calibrated scale
    PICTURE the career scale with role stops and an orange pointer at today
-   COLOUR aluminium ground, black ink, orange pointer; graphite at night
+   COLOUR soft blue ground, white cards, black ink, orange pointer; graphite at night
    TYPE Geist 600 display + Geist text
    LAYOUT name and pitch across the top, scale full width beneath; phone stacks the scale vertically */
-:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--card:light-dark(#f6f6f7,#1d1e21);--ink:light-dark(#111214,#ececee);--mute:light-dark(#55585e,#a3a6ad);--rule:light-dark(#c9cbcf,#34363b);--or:#ff4f00;--dark:light-dark(#111214,#0c0d0e);--on:#f3f3f4}
+:root{color-scheme:light dark;--bg:light-dark(#e8f0fa,#141517);--card:light-dark(#ffffff,#1d1e21);--ink:light-dark(#111214,#ececee);--mute:light-dark(#4a5566,#a3a6ad);--rule:light-dark(#cbd8e8,#34363b);--or:#ff4f00;--dark:light-dark(#111214,#0c0d0e);--on:#f3f3f4}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
@@ -30,13 +30,12 @@ a{color:inherit}
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
-nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:6px 22px;padding:12px max(5vw,16px)}
 .mark{font-weight:700;letter-spacing:-.02em;margin-right:auto;text-decoration:none}
 nav a.l{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
 nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 </style>
 <nav><div class="wrap">
-<a class="mark" href="#top">Veeraraghavan TV</a>
 <a class="l" href="#work">Case studies</a>
 <a class="l" href="#how">How I work</a>
 <a class="l" href="#contact">Contact</a>
@@ -225,27 +224,27 @@ const cases=[
 {t:"An AI tax platform, from internal tool to SaaS",m:"Ryan · Senior Manager, Product Management · 2025 to present",
 p:"Tax determination for sales and use tax was manual, slow and hard to audit.",
 r:"Owned vision, roadmap and CapEx; led a 15-person team of PMs, engineers and data architects with data science and ML partners.",
-d:"Built it 0-to-1 and dogfooded it with our internal managed-services team before any client. Added industry models for oil and gas and manufacturing, expert review below 70% confidence, and auditor-ready explanations for every decision. Then set four-tier SaaS pricing and ran client demos.",
+d:"Built it 0-to-1 and dogfooded it with our internal managed-services team before any client. Added industry models for oil and gas and manufacturing, and calibrated their confidence scores so the 70% threshold reliably sent uncertain cases to expert review. Every decision gets an auditor-ready explanation showing the keywords that drove it. Then set four-tier SaaS pricing and ran client demos.",
 res:["17 clients","30% faster processing","90% eval accuracy"],
-f:"How a tax decision flows",s:[["ERP data in","SAP, Ariba and Coupa through an API data layer"],["Rules and ML","Industry models predict the tax treatment"],["Confidence check","Below 70% goes to an expert reviewer",1],["Audit-ready report","Explanation notes, exported for filing after auditor review"]]},
+f:"How a tax decision flows",s:[["ERP data in","SAP, Ariba and Coupa through an API data layer"],["Rules and ML","Industry models predict the tax treatment"],["Calibrated confidence","Below 70% goes to an expert reviewer",1],["Audit-ready report","Keyword-level explanations, exported for filing after auditor review"]]},
 {t:"An AI research agent in production",m:"Ryan · 2025 to present",
 p:"Staff spent too long finding answers across research and internal knowledge.",
 r:"Product owner from concept to production.",
-d:"Shipped an agent with RAG, tool calling and guardrails on the OpenAI and Claude SDKs. Tuned document chunking and indexing, and tracked latency, errors and token cost.",
+d:"Shipped an agent with RAG, tool calling and guardrails on the OpenAI and Claude SDKs. Re-designed document chunking and indexing so retrieval found the right passages faster, cutting average response time from 90 to 35 seconds. Tracked latency, errors and token cost in production.",
 res:["40% productivity gain","61% faster responses","90 s → 35 s"],
-f:"How the agent answers",s:[["Question","A user asks in plain language"],["Retrieve","RAG finds the relevant documents"],["Act","The agent calls tools where needed"],["Check","Guardrails and evals before the answer",1]]},
-{t:"Payments for a $2.5B e-commerce marketplace",m:"Boeing · Lead Product Manager · 2022 to 2024",
-p:"Airline customers abandoned checkout and too many payments failed.",
-r:"Owned the full marketplace, from the shop layer to cart, checkout and payments, with a 10-member scrum team.",
-d:"Launched PayPal, Apple Pay and Stripe for cards, with providers chosen on transaction volume. Built payment orchestration with tokenization and risk-based 3-D Secure under PCI DSS, and automated settlement to OEM vendors, refunds and chargebacks.",
-res:["$2.5B revenue impact","40% higher payment success","30% lower cart abandonment"],
-f:"How a payment is routed",s:[["Checkout","Shopper picks a preferred method"],["Orchestration","Routes to the right provider",1],["Authorise","Tokenized card with 3-D Secure"],["Settle","Vendor payouts and reconciliation"]]},
+f:"How the agent answers",s:[["Question","A user asks in plain language"],["Retrieve","Tuned chunking and indexing find the right passages"],["Act","The agent calls tools where needed"],["Check","Guardrails and evals before the answer",1]]},
+{t:"The end-to-end e-commerce journey on Shop.Boeing.com",m:"Boeing · Lead Product Manager · 2022 to 2024",
+p:"Airline customers abandoned checkout, too many payments failed, and orders took too long to fulfil.",
+r:"Owned the whole e-commerce journey on Shop.Boeing.com, from shop and cart to checkout, payments and fulfilment, with a 10-member scrum team.",
+d:"Launched PayPal, Apple Pay and Stripe for cards, with providers chosen on transaction volume. Built payment orchestration with tokenization and risk-based 3-D Secure under PCI DSS, and automated settlement to OEM vendors, refunds and chargebacks. Optimized order fulfilment with predictive analytics.",
+res:["$2.5B revenue impact","40% higher payment success","30% lower cart abandonment","25% shorter lead time"],
+f:"How a shopper buys",s:[["Shop","Shopper browses and picks products"],["Add to cart","Items and pricing held in the cart"],["Checkout","Shopper picks a preferred payment method"],["Orchestration","Routes the payment to the right provider",1],["Authorise","Tokenized card with 3-D Secure, or PayPal and Apple Pay"],["Settle","Per-transaction vendor payouts and reconciliation"],["Fulfil","Predictive analytics speed up order fulfilment"]]},
 {t:"Dell's first B2B commerce API marketplace",m:"Dell Technologies · Senior Product Manager · 2018 to 2022",
 p:"Partners needed two weeks to connect their systems to place orders.",
 r:"Took the platform from idea to launch with a 9-member team; also owned Dell.com checkout.",
-d:"Launched self-serve APIs with partner identity (CIAM, federated identity and two-factor authentication). On Dell.com, ran A/B tests and funnel analysis to lift checkout conversion, and moved offline orders online with OCR.",
-res:["$300B annual orders","2 weeks → 30 minutes","15% checkout lift on $8B"],
-f:"How a partner goes live",s:[["Sign up","Self-serve developer portal"],["Secure","Federated identity and two-factor login"],["Build","Order and catalogue APIs"],["Live","Onboarded in 30 minutes",1]]}];
+d:"B2B customers got quotes on Premier.dell.com, then punched out directly from their ERP systems to Dell through our APIs, with each user authenticated by an OAuth token. Orders flowed through to fulfilment, and buyers could track status and carrier by order ID. I launched those self-serve APIs with partner identity (CIAM, OAuth and two-factor authentication). On Dell.com, ran A/B tests and funnel analysis to lift checkout conversion, and moved offline orders online with OCR, saving $1.2M a year and cutting order handling from 10 to 4 minutes.",
+res:["$300B annual orders","2 weeks → 30 minutes","15% checkout lift on $8B","$1.2M saved a year","10 → 4 min per order"],
+f:"How a B2B order flows",s:[["Self-serve onboarding","New partner connects and goes live in 30 minutes",1],["Quote","Buyer gets a quote on Premier.dell.com"],["ERP punch-out","Buyer punches out from their ERP to Dell through API, authenticated by an OAuth token"],["Order to fulfilment","The order flows through to fulfilment"],["Order tracking","Buyer checks status by order ID, including the carrier"]]}];
 document.getElementById("cases").innerHTML=cases.map(c=>`<article class="case"><div><h3>${c.t}</h3><p class="meta">${c.m}</p><dl><div><dt>Problem</dt><dd>${c.p}</dd></div><div><dt>My role</dt><dd>${c.r}</dd></div><div><dt>What I did</dt><dd>${c.d}</dd></div></dl><div class="res">${c.res.map(x=>`<span>${x}</span>`).join("")}</div></div><div class="flow" aria-label="${c.f}"><p class="ftitle">${c.f}</p>${c.s.map((x,i)=>`${i?'<div class="ln"></div>':""}<div class="st${x[2]?" hl":""}"><div class="dot">${i+1}</div><p><b>${x[0]}</b><span>${x[1]}</span></p></div>`).join("")}</div></article>`).join("");
 }
 </script>
