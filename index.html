@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veeraraghavan TV portfolio</title>
-<meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career scale from 2005 to today, four case studies with simple flow diagrams, working principles and contact details. Styled like a precision instrument: soft blue ground, black type and an orange pointer. Also known as a PM portfolio, personal website or case study site.">
+<meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career list with the most recent role first, five products I built, each with a simple flow diagram, working principles and contact details. Styled like a precision instrument: soft blue ground, black type and an orange pointer. Also known as a PM portfolio, personal website or work showcase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE occasion: a personal website, calm and exact, for hiring managers
    IDEA a precision instrument: a career read off one long calibrated scale
-   PICTURE the career scale with role stops and an orange pointer at today
+   PICTURE the career list, most recent role first, current role marked in orange
    COLOUR soft blue ground, white cards, black ink, orange pointer; graphite at night
    TYPE Geist 600 display + Geist text
    LAYOUT name and pitch across the top, scale full width beneath; phone stacks the scale vertically */
@@ -36,7 +36,7 @@ nav a.l{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
 nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 </style>
 <nav><div class="wrap">
-<a class="l" href="#work">Case studies</a>
+<a class="l" href="#work">Products I built</a>
 <a class="l" href="#how">How I work</a>
 <a class="l" href="#contact">Contact</a>
 </div></nav>
@@ -52,7 +52,7 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 .btn:focus-visible{outline:3px solid var(--or);outline-offset:2px}
 .nm{font-size:clamp(26px,2.6vw,32px);font-weight:700;letter-spacing:-.02em;margin:0;line-height:1.1}
 .ct{display:flex;flex-wrap:wrap;gap:6px 22px;margin:8px 0 22px;font-size:15px;font-weight:500;padding-bottom:18px;border-bottom:1px solid var(--rule)}
-.ct span{white-space:nowrap;overflow-wrap:anywhere}
+.ct span{overflow-wrap:anywhere}
 .ct span+span{color:var(--mute)}
 @media(max-width:420px){.ct span{white-space:normal}}
 .read{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule)}
@@ -60,17 +60,14 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 .read b{display:block;font-size:clamp(26px,2.6vw,34px);font-weight:600;letter-spacing:-.02em;white-space:nowrap}
 .read span{font-size:14px;color:var(--mute)}
 .scale{margin-top:clamp(32px,4vw,56px);position:relative}
-.track{position:relative;height:150px;border-top:2px solid var(--ink)}
-.tick{position:absolute;top:-2px;width:1px;background:var(--ink)}
-.yr{position:absolute;top:22px;transform:translateX(-50%);font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
-.seg{position:absolute;top:-14px;height:10px;border-radius:2px;background:var(--ink)}
-.seg.now{background:var(--or)}
-.stop{position:absolute;top:48px;font-size:14px;line-height:1.3;padding-left:8px;border-left:1px solid var(--rule)}
-.stop b{display:block;font-size:15px}
-.stop span{color:var(--mute)}
-.ptr{position:absolute;top:-30px;width:0;height:0;border-left:9px solid transparent;border-right:9px solid transparent;border-top:14px solid var(--or);transform:translateX(-50%)}
+.track{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:2px solid var(--ink)}
+.stop{padding:14px 14px 4px 0;font-size:14px;line-height:1.35;border-top:6px solid var(--ink);margin-top:-4px;margin-right:4px}
+.stop.n{border-top-color:var(--or)}
 @media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:700px){.track{height:auto;border-top:0;border-left:2px solid var(--ink);padding:4px 0 4px 18px}.tick,.yr,.ptr{display:none}.seg{display:none}.stop{position:static;border-left:0;padding:0 0 14px;display:block}.stop.n b::after{content:"";display:inline-block;width:10px;height:10px;margin-left:8px;border-radius:50%;background:var(--or)}}
+.stop b{display:block;font-size:16px}
+.stop span{display:block;color:var(--mute)}
+.stop i{display:block;font-style:normal;font-size:13px;color:var(--mute);margin-top:4px;font-variant-numeric:tabular-nums}
+@media(max-width:700px){.track{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--ink)}.stop{border-top:0;margin:0;padding:6px 0 12px 16px;position:relative}.stop::before{content:"";position:absolute;left:-7px;top:12px;width:12px;height:12px;border-radius:50%;background:var(--ink)}.stop.n::before{background:var(--or)}}
 </style>
 <header class="band hero" id="top"><div class="wrap">
 <div class="top">
@@ -80,7 +77,7 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 <h1>I build AI platforms and commerce products from zero, then scale them.</h1>
 <p class="lead">Product leader with 21 years of experience, 15+ in product management, across AI and data platforms, e-commerce and payments. Based in Bengaluru, working with teams across the US, Europe and India.</p>
 <div class="cta">
-<a class="btn p" href="#work">See case studies</a>
+<a class="btn p" href="#work">See products I built</a>
 <a class="btn" href="https://www.linkedin.com/in/tvveeraraghavvan">LinkedIn</a>
 </div>
 </div>
@@ -91,7 +88,7 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 <div><b>$12.8M</b><span>annual savings from AI and automation</span></div>
 </div>
 </div>
-<div class="scale" aria-label="Career timeline 2005 to today">
+<div class="scale" aria-label="Career, most recent first">
 <div class="track" id="track"></div>
 </div>
 </div></header>
@@ -99,7 +96,7 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 <style>
 .dark{background:var(--dark);color:var(--on)}
 .dark .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.dark b{display:block;font-size:clamp(28px,3vw,40px);font-weight:600;letter-spacing:-.02em;color:var(--or);white-space:nowrap}
+.dark b{display:block;font-size:clamp(26px,2.6vw,36px);font-weight:600;letter-spacing:-.02em;color:var(--or)}
 .dark span{font-size:15px;color:#b9bcc2}
 @media(max-width:700px){.dark .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
@@ -134,14 +131,14 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 @media(max-width:820px){.case{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="work"><div class="wrap">
-<h2>Case studies</h2>
-<p class="sub">Four products, each taken from problem to measurable result. Client names and internal screens are left out; diagrams are simplified.</p>
+<h2>Products I built</h2>
+<p class="sub">Five products, each taken from problem to measurable result. Client names and internal screens are left out; diagrams are simplified.</p>
 <div class="cases" id="cases"></div>
 </div></section>
 
 <style>
 #how{background:var(--card);border-block:1px solid var(--rule)}
-.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:24px 32px;margin-top:28px}
+.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:24px 28px;margin-top:28px}
 .pr div{border-top:2px solid var(--ink);padding-top:12px}
 .pr h3{font-size:19px}
 .pr p{margin:6px 0 0;color:var(--mute)}
@@ -152,7 +149,7 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 <h2>How I work</h2>
 <p class="sub">Five habits that show up in every product I've shipped.</p>
 <div class="pr">
-<div><h3>Dogfood first</h3><p>Ship to an internal team before any client. Their daily use finds the gaps that demos never do.</p></div>
+<div><h3>Piloted internally first</h3><p>Ship to an internal team before any client. Their daily use finds the gaps that demos never do.</p></div>
 <div><h3>Evals are release gates</h3><p>AI ships only when it passes a golden dataset. Low-confidence answers go to an expert, and their fixes feed retraining.</p></div>
 <div><h3>Platform before features</h3><p>Build the shared data and identity layers once, then let every product reuse them.</p></div>
 <div><h3>Prototype before spec</h3><p>I build working prototypes, using Claude, so engineering reviews a target they can click, not a document.</p></div>
@@ -208,23 +205,17 @@ footer{background:var(--dark);color:#8a8d93;font-size:14px;padding:18px max(5vw,
 <script>
 {
 const roles=[
-{a:2005,b:2011.2,t:"Fidelity Investments",r:"System Analyst"},
-{a:2011.2,b:2018.1,t:"IBM",r:"Product Owner"},
-{a:2018.1,b:2022.1,t:"Dell",r:"Senior PM"},
-{a:2022.1,b:2024.7,t:"Boeing",r:"Lead PM"},
-{a:2025.2,b:2026.95,t:"Ryan",r:"Senior Manager, PM",n:1}];
-const A=2005,B=2027,pct=y=>((y-A)/(B-A)*100).toFixed(2)+"%";
-const tr=document.getElementById("track");
-let h="";
-for(let y=A;y<=B;y++){const big=y%5===0;h+=`<div class="tick" style="left:${pct(y)};height:${big?14:7}px"></div>`;if(big)h+=`<div class="yr" style="left:${pct(y)}">${y}</div>`}
-roles.forEach(r=>{h+=`<div class="seg${r.n?" now":""}" style="left:${pct(r.a)};width:calc(${pct(r.b)} - ${pct(r.a)} - 3px)"></div>`;h+=`<div class="stop${r.n?" n":""}" style="left:${pct(r.a)}"><b>${r.t}</b><span>${r.r}</span></div>`});
-h+=`<div class="ptr" style="left:${pct(2026.95)}"></div>`;
-tr.innerHTML=h;
+{t:"Ryan",r:"Senior Manager, Product Management",y:"2025 – present",n:1},
+{t:"Boeing",r:"Lead Product Manager",y:"2022 – 2024"},
+{t:"Dell",r:"Senior Product Manager",y:"2018 – 2022"},
+{t:"IBM",r:"Product Owner",y:"2011 – 2018"},
+{t:"Fidelity Investments",r:"System Analyst",y:"2005 – 2011"}];
+document.getElementById("track").innerHTML=roles.map(r=>`<div class="stop${r.n?" n":""}"><b>${r.t}</b><span>${r.r}</span><i>${r.y}</i></div>`).join("");
 const cases=[
 {t:"An AI tax platform, from internal tool to SaaS",m:"Ryan · Senior Manager, Product Management · 2025 to present",
 p:"Tax determination for sales and use tax was manual, slow and hard to audit.",
 r:"Owned vision, roadmap and CapEx; led a 15-person team of PMs, engineers and data architects with data science and ML partners.",
-d:"Built it 0-to-1 and dogfooded it with our internal managed-services team before any client. Added industry models for oil and gas and manufacturing, and calibrated their confidence scores so the 70% threshold reliably sent uncertain cases to expert review. Every decision gets an auditor-ready explanation showing the keywords that drove it. Then set four-tier SaaS pricing and ran client demos.",
+d:"Built it 0-to-1 and piloted it internally with our managed-services team before any client. Added industry models for oil and gas and manufacturing, and calibrated their confidence scores so the 70% threshold reliably sent uncertain cases to expert review. Every decision gets an auditor-ready explanation showing the keywords that drove it. Then set four-tier SaaS pricing.",
 res:["17 clients","30% faster processing","90% eval accuracy"],
 f:"How a tax decision flows",s:[["ERP data in","SAP, Ariba and Coupa through an API data layer"],["Rules and ML","Industry models predict the tax treatment"],["Calibrated confidence","Below 70% goes to an expert reviewer",1],["Audit-ready report","Keyword-level explanations, exported for filing after auditor review"]]},
 {t:"An AI research agent in production",m:"Ryan · 2025 to present",
@@ -233,6 +224,12 @@ r:"Product owner from concept to production.",
 d:"Shipped an agent with RAG, tool calling and guardrails on the OpenAI and Claude SDKs. Re-designed document chunking and indexing so retrieval found the right passages faster, cutting average response time from 90 to 35 seconds. Tracked latency, errors and token cost in production.",
 res:["40% productivity gain","61% faster responses","90 s → 35 s"],
 f:"How the agent answers",s:[["Question","A user asks in plain language"],["Retrieve","Tuned chunking and indexing find the right passages"],["Act","The agent calls tools where needed"],["Check","Guardrails and evals before the answer",1]]},
+{t:"DataHub: one data platform for ERP data",m:"Ryan · 2025 to present",
+p:"Each product pulled ERP data its own way through costly Alteryx workflows.",
+r:"Owned the build vs buy decision, the roadmap and delivery.",
+d:"Built DataHub 0-to-1 as an API platform that brings SAP, Ariba, Coupa and Enverus data into one canonical data model, so every product reads the same clean data. Added monitoring dashboards, and ran feature-parity checks before migrating off Alteryx.",
+res:["Replaced Alteryx","Lower license costs","4 ERP sources, one model"],
+f:"How data flows",s:[["ERP sources","SAP, Ariba, Coupa and Enverus"],["API connectors","Data pulled through APIs, not manual workflows"],["Canonical data model","One shared model for every product",1],["Monitoring","Dashboards watch the data feeds"],["Reuse","Feeds Tax Studio and other products"]]},
 {t:"The end-to-end e-commerce journey on Shop.Boeing.com",m:"Boeing · Lead Product Manager · 2022 to 2024",
 p:"Airline customers abandoned checkout, too many payments failed, and orders took too long to fulfil.",
 r:"Owned the whole e-commerce journey on Shop.Boeing.com, from shop and cart to checkout, payments and fulfilment, with a 10-member scrum team.",
