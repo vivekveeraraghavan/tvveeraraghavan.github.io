@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veeraraghavan TV portfolio</title>
-<meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career list with the most recent role first, five products I built, each with a simple flow diagram, working principles and contact details. Styled like a precision instrument: soft blue ground, black type and an orange pointer. Also known as a PM portfolio, personal website or work showcase.">
+<meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career list with the most recent role first, five products I built, each with a simple flow diagram, working habits led by customer discovery, key skills and contact details. Styled like a precision instrument: soft blue ground, black type and an orange pointer. Also known as a PM portfolio, personal website or work showcase.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <style>
@@ -138,25 +138,31 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 
 <style>
 #how{background:var(--card);border-block:1px solid var(--rule)}
-.pr{display:grid;grid-template-columns:repeat(auto-fit,minmax(12em,1fr));gap:24px 28px;margin-top:28px}
+.pr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;margin-top:28px}
+.pr .lead{border-top-color:var(--or)}
+.sk{font-weight:600;margin:36px 0 10px}
+@media(max-width:860px){.pr{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pr{grid-template-columns:minmax(0,1fr)}}
 .pr div{border-top:2px solid var(--ink);padding-top:12px}
 .pr h3{font-size:19px}
 .pr p{margin:6px 0 0;color:var(--mute)}
-.tools{margin-top:32px;display:flex;flex-wrap:wrap;gap:8px}
+.tools{display:flex;flex-wrap:wrap;gap:8px}
 .tools span{background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:4px 10px;font-size:14px}
 </style>
 <section class="band" id="how"><div class="wrap">
 <h2>How I work</h2>
-<p class="sub">Five habits that show up in every product I've shipped.</p>
+<p class="sub">I start with the customer's problem, prove it is worth solving, then build. Six habits that show up in every product I've shipped.</p>
 <div class="pr">
+<div class="lead"><h3>Problem before solution</h3><p>Talk to customers and the people doing the work before writing a single requirement. Tax Studio began with interviews about how tax decisions were made by hand, slowly and hard to audit.</p></div>
+<div class="lead"><h3>Frame it as a hypothesis</h3><p>Turn each problem into a hypothesis with a success metric and a guardrail, then test it: A/B tests on Dell.com checkout, adoption and DAU/MAU in Pendo.</p></div>
 <div><h3>Piloted internally first</h3><p>Ship to an internal team before any client. Their daily use finds the gaps that demos never do.</p></div>
+<div><h3>Prototype before spec</h3><p>I build working prototypes, using Claude, so engineering reviews a target they can click, not a document.</p></div>
 <div><h3>Evals are release gates</h3><p>AI ships only when it passes a golden dataset. Low-confidence answers go to an expert, and their fixes feed retraining.</p></div>
 <div><h3>Platform before features</h3><p>Build the shared data and identity layers once, then let every product reuse them.</p></div>
-<div><h3>Prototype before spec</h3><p>I build working prototypes, using Claude, so engineering reviews a target they can click, not a document.</p></div>
-<div><h3>One number per product</h3><p>Every product has a north-star metric and a guardrail, tracked from day one in Pendo or Google Analytics.</p></div>
 </div>
-<div class="tools" aria-label="Skills and tools">
-<span>LLMs, RAG and AI agents</span><span>Evals and guardrails</span><span>Payment orchestration</span><span>Stripe, PayPal, Apple Pay</span><span>Multi-tenant SaaS</span><span>OAuth/OIDC, SCIM, RBAC</span><span>APIs and data platforms</span><span>A/B testing</span><span>SaaS pricing and go-to-market</span><span>CSPO, SAFe Agilist</span>
+<p class="sk">Key skills</p>
+<div class="tools" aria-label="Key skills">
+<span>Customer discovery</span><span>Problem framing</span><span>Customer interviews</span><span>Hypothesis testing and A/B tests</span><span>Product strategy and roadmaps</span><span>Prioritization</span><span>SaaS pricing and go-to-market</span><span>Stakeholder management</span><span>LLMs, RAG and AI agents</span><span>Evals and guardrails</span><span>APIs and data platforms</span><span>Payment orchestration</span><span>Multi-tenant SaaS and identity (OAuth/OIDC, RBAC)</span><span>Agile (CSPO, SAFe Agilist)</span>
 </div>
 </div></section>
 
