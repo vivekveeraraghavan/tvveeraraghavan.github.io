@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veeraraghavan TV portfolio</title>
 <meta name="claude:search" content="A one-page product management portfolio for a product leader in AI platforms, e-commerce and payments. Visitors scan headline impact numbers, a career list with the most recent role first, five products I built, each with a simple flow diagram, working habits led by customer discovery, key skills and contact details. Styled like a precision instrument: soft blue ground, black type and an orange pointer. Also known as a PM portfolio, personal website or work showcase.">
+<meta property="og:title" content="Veeraraghavan TV: products I built">
+<meta property="og:description" content="Product leader in AI platforms, e-commerce and payments. Five products, each from customer problem to measurable result.">
+<meta property="og:image" content="https://vivekveeraraghavan.github.io/tvveeraraghavan.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:url" content="https://vivekveeraraghavan.github.io/tvveeraraghavan.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap">
 <style>
@@ -47,6 +55,13 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 .hero h1{font-size:clamp(36px,5.4vw,60px)}
 .hero p.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute);max-width:46ch;margin:16px 0 0}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.ind{margin:18px 0 0;display:grid;gap:8px;max-width:62ch}
+.ind div{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 12px;font-size:15px}
+.ind dt{font-weight:600}
+.ind dd{margin:0;color:var(--mute);display:flex;flex-wrap:wrap;gap:2px 0}
+.ind dd span{white-space:nowrap}
+.ind dd span:not(:last-child)::after{content:"·";margin:0 8px;color:var(--mute)}
+@media(max-width:480px){.ind div{grid-template-columns:minmax(0,1fr)}}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:6px;font-weight:600;text-decoration:none;border:1px solid var(--ink)}
 .btn.p{background:var(--ink);color:var(--bg)}
 .btn:focus-visible{outline:3px solid var(--or);outline-offset:2px}
@@ -76,6 +91,10 @@ nav a.l:hover,nav a.l:focus-visible{color:var(--ink)}
 <p class="ct"><span>+91 99013 88001</span><span>iyerveeraraghavantv@gmail.com</span><span>Bengaluru, India</span></p>
 <h1>I build AI platforms and commerce products from zero, then scale them.</h1>
 <p class="lead">Product leader with 21 years of experience, 15+ in product management, across AI and data platforms, e-commerce and payments. Based in Bengaluru, working with teams across the US, Europe and India.</p>
+<dl class="ind">
+<div><dt>Industries</dt><dd><span>Tax and compliance</span><span>Aerospace and aviation</span><span>E-commerce and retail</span><span>Enterprise technology</span><span>Financial services</span><span>HR and payroll</span></dd></div>
+<div><dt>Technology</dt><dd><span>AI and LLMs</span><span>RAG and AI agents</span><span>Payments</span><span>APIs and integrations</span><span>Data platforms</span><span>Cloud SaaS</span><span>Identity and access</span></dd></div>
+</dl>
 <div class="cta">
 <a class="btn p" href="#work">See products I built</a>
 <a class="btn" href="https://www.linkedin.com/in/tvveeraraghavvan">LinkedIn</a>
@@ -227,9 +246,9 @@ f:"How a tax decision flows",s:[["ERP data in","SAP, Ariba and Coupa through an 
 {t:"An AI research agent in production",m:"Ryan · 2025 to present",
 p:"Staff spent too long finding answers across research and internal knowledge.",
 r:"Product owner from concept to production.",
-d:"Shipped an agent with RAG, tool calling and guardrails on the OpenAI and Claude SDKs. Re-designed document chunking and indexing so retrieval found the right passages faster, cutting average response time from 90 to 35 seconds. Tracked latency, errors and token cost in production.",
+d:"Shipped an agent with RAG, tool calling and guardrails on the OpenAI and Claude SDKs. Re-designed document chunking, indexing and embeddings so retrieval found the right passages faster, cutting average response time from 90 to 35 seconds. Tracked latency, errors and token cost in production.",
 res:["40% productivity gain","61% faster responses","90 s → 35 s"],
-f:"How the agent answers",s:[["Question","A user asks in plain language"],["Retrieve","Tuned chunking and indexing find the right passages"],["Act","The agent calls tools where needed"],["Check","Guardrails and evals before the answer",1]]},
+f:"How the agent answers",s:[["Question","A user asks in plain language"],["Retrieve","Tuned chunking, indexing and embeddings find the right passages"],["Act","The agent calls tools where needed"],["Check","Guardrails and evals before the answer",1]]},
 {t:"DataHub: one data platform for ERP data",m:"Ryan · 2025 to present",
 p:"Each product pulled ERP data its own way through costly Alteryx workflows.",
 r:"Owned the build vs buy decision, the roadmap and delivery.",
